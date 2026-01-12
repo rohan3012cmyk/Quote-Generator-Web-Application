@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quote Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Background Shapes -->
+<ul class="background">
+    <li></li><li></li><li></li><li></li><li></li>
+</ul>
+
+<div class="card">
+    <div class="top-bar">
+        <h1>✨ Daily Motivation</h1>
+        <button class="toggle" onclick="toggleMode()">🌙</button>
+    </div>
+
+    <div class="quote-box">
+        <p id="quote">Click the button to feel inspired</p>
+        <span id="author">— Unknown</span>
+    </div>
+
+    <div class="buttons">
+        <button onclick="generateQuote()">New Quote</button>
+        <button onclick="copyQuote()" class="secondary">Copy</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
